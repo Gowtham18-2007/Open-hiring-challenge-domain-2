@@ -1,0 +1,1 @@
+Save genuine evidence screenshots here: Week 1 setup/programs/GitHub; Week 2 arrays/functions/debugging; Week 3 frontend desktop/mobile. Do not use mock screenshots as proof.
